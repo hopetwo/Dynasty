@@ -1,6 +1,6 @@
 # AGENTS.md
 
-The Wheel is a digital card game repository. These are the rules for AI agents (and humans) working in it.
+Dynasty is a digital card game repository. These are the rules for AI agents (and humans) working in it.
 
 ## Branching
 
